@@ -1,0 +1,712 @@
+.header {
+  .banner {
+    width: 100%;
+    display: flex;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 80px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 600;
+    letter-spacing: .02em;
+    user-select: none;
+
+    img {
+      width: 100%;
+      height: 380px;
+      object-fit: cover;
+    }
+
+    .banner-text {
+      max-width: 1296px;
+      width: 100%;
+      height: 126px;
+      padding-left: 12px;
+      padding-right: 12px;
+      position: absolute;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-direction: column;
+      gap: 8px;
+
+      h2 {
+        color: #fff;
+        font-size: 80px;
+        line-height: 1.2;
+      }
+
+      h3 {
+        color: #fff;
+        font-size: 48px;
+        line-height: 1.2;
+      }
+    }
+
+    .background-text {
+      width: 100%;
+      height: 220px;
+      font-size: 260px;
+      color: #ffffff57;
+      position: absolute;
+      top: 180px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      line-height: 1;
+    }
+  }
+}
+
+.content {
+  .container {
+    max-width: 1296px;
+    width: 100%;
+    padding-left: 12px;
+    padding-right: 12px;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    margin-right: auto;
+    margin-left: auto;
+
+    .label {
+      width: 196px;
+      height: 459px;
+      font-family: Arial, Helvetica, sans-serif;
+      padding-right: 16px;
+      font-size: 18px;
+      position: sticky;
+      top: 64px;
+      z-index: 990;
+      flex-shrink: 0;
+
+      li {
+        width: 180px;
+        line-height: 2.84;
+        text-align: center;
+        font-weight: bold;
+      }
+
+      a {
+        color: rgba(0, 0, 0, 0.799);
+        text-decoration: none;
+
+        &:hover {
+          display: block;
+          color: white;
+          background: black;
+        }
+      }
+    }
+
+    .article {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      width: 100%;
+      max-width: 1076px;
+      height: auto;
+
+      .topicbox {
+        display: flex;
+        justify-content: space-between;
+        gap: 24px;
+        height: auto;
+
+        .card-img {
+          width: 526px;
+          max-width: 100%;
+          margin-left: 0;
+          flex-shrink: 0;
+        }
+
+        img {
+          width: 100%;
+          height: 256px;
+          object-fit: cover;
+        }
+
+        .topic {
+          flex: 1;
+          min-width: 0;
+          height: auto;
+          margin-left: 0;
+
+          .context {
+            p {
+              font-family: Verdana, Geneva, Tahoma, sans-serif;
+              padding-top: 55px;
+              font-size: 16px;
+              font-weight: 500;
+              color: rgba(0, 0, 0, 0.799);
+            }
+
+            h2 {
+              font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+              padding-top: 15px;
+              font-size: 25px;
+              font-weight: bold;
+              line-height: 1.5;
+              color: rgba(0, 0, 0, 0.799);
+            }
+
+            a {
+              text-decoration: none;
+            }
+          }
+
+          .time {
+            color: #666;
+            display: flex;
+            justify-content: space-between;
+            padding-bottom: 30px;
+
+            .detail {
+              display: flex;
+
+              .icon {
+                font-size: 18px;
+                font-variation-settings:
+                  'FILL' 0,
+                  'wght' 200,
+                  'GRAD' 0,
+                  'opsz' 24;
+                padding-right: 5px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .page {
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+    margin-bottom: 80px;
+
+    .page-btn {
+      max-width: 1296px;
+      width: 100%;
+      height: 44px;
+      display: flex;
+      justify-content: flex-end;
+      padding-left: 12px;
+      padding-right: 12px;
+
+      ul {
+        width: 384px;
+        display: flex;
+        justify-content: space-between;
+        line-height: 1.5;
+
+        a {
+          text-decoration: none;
+          color: #404040;
+
+          li {
+            width: 40px;
+            height: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            &:hover {
+              border-radius: 50%;
+              padding: 10px;
+              background-color: #404040;
+              color: #fff;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.subscription {
+  width: 100%;
+  height: 440px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+  > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .subscriptionbox {
+    max-width: 1296px;
+    width: 100%;
+    height: 100%;
+    padding-left: 12px;
+    padding-right: 12px;
+    display: flex;
+    position: absolute;
+    justify-content: space-between;
+    align-items: center;
+
+    > div:first-child {
+      width: 526px;
+      flex-shrink: 0;
+
+      img {
+        width: 100%;
+        height: auto;
+      }
+    }
+
+    .subscription-textbox {
+      width: 746px;
+      max-width: 100%;
+      padding-top: 80px;
+      padding-bottom: 80px;
+      padding-left: 40px;
+      padding-right: 40px;
+      display: flex;
+      flex-direction: column;
+
+      h2 {
+        color: #fff;
+        font-size: 80px;
+        line-height: 1.2;
+      }
+
+      h3 {
+        color: #fff;
+        font-size: 16px;
+        line-height: 1.5;
+      }
+
+      .subscription-form {
+        width: 100%;
+        height: 64px;
+        display: flex;
+        align-items: center;
+        border: 1px solid #ffffff;
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 50px;
+        padding: 8px;
+        margin-top: 24px;
+
+        input {
+          flex: 1;
+          min-width: 0;
+          height: 100%;
+          border: 0;
+          padding-left: 24px;
+          padding-right: 16px;
+          font-size: 16px;
+          outline: none;
+          background: transparent;
+          color: #ffffff;
+
+          &::placeholder {
+            color: rgba(255, 255, 255, 0.7);
+          }
+        }
+
+        button {
+          width: 88px;
+          height: 48px;
+          flex-shrink: 0;
+          border: 0;
+          border-radius: 50px;
+          background-color: #ffffff;
+          color: #24140B;
+          font-size: 16px;
+          cursor: pointer;
+        }
+      }
+    }
+  }
+}
+
+/* AI製作動畫 */
+.image-container {
+  /* 2. 💡 關鍵屬性：隱藏超出容器範圍的內容 */
+  /* 當內部的圖片放大時，這會阻止它溢出到容器外面 */
+  overflow: hidden;
+  
+  /* 3. 其他可選樣式 */
+  border: 1px solid #ccc;
+  position: relative; /* 幫助 img 定位 */
+  cursor: pointer;    /* 當滑鼠移上去時顯示手指形狀 */
+}
+
+.image-container img {
+  /* 1. 讓圖片填滿容器 */
+  width: 100%;
+  height: 100%;
+  
+  /* 2. 💡 關鍵屬性： object-fit 確保圖片比例正常且填滿 */
+  object-fit: cover;
+  
+  /* 3. 💡 關鍵屬性：加入 CSS Transition，讓放大過程平滑 */
+  /* transition: [屬性名稱] [持續時間] [時間函數] */
+  transition: transform 0.3s ease-in-out;
+}
+
+/* 4. 💡 關鍵步驟：當容器 (.image-container) 被 hover 時， */
+/* 改變其內部的圖片 (.image-container:hover img) 的 transform 屬性。 */
+.image-container:hover img {
+  /* 將圖片放大至原本大小的 1.1 倍 */
+  transform: scale(1.1);
+}
+
+@media (max-width: 1295px) {
+  .header {
+    .banner {
+      .background-text {
+        height: 190px;
+        top: 170px;
+        font-size: 220px;
+      }
+    }
+  }
+
+  .content {
+    .container {
+      gap: 16px;
+
+      .label {
+        width: 180px;
+        padding-right: 8px;
+
+        li {
+          width: 164px;
+        }
+      }
+
+      .article {
+        .topicbox {
+          gap: 16px;
+
+          .card-img {
+            width: 420px;
+          }
+
+          .topic {
+            .context {
+              p {
+                padding-top: 16px;
+              }
+
+              h2 {
+                font-size: 22px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .subscription {
+    .subscriptionbox {
+      > div:first-child {
+        width: 42%;
+      }
+
+      .subscription-textbox {
+        width: 58%;
+
+        h2 {
+          font-size: 64px;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 991px) {
+  .header {
+    .banner {
+      img {
+        height: 320px;
+      }
+
+      .banner-text {
+        h2 {
+          font-size: 64px;
+        }
+
+        h3 {
+          font-size: 40px;
+        }
+      }
+
+      .background-text {
+        height: 150px;
+        top: 170px;
+        font-size: 170px;
+      }
+    }
+  }
+
+  .content {
+    .container {
+      gap: 16px;
+
+      .label {
+        width: 164px;
+        padding-right: 8px;
+
+        li {
+          width: 156px;
+          font-size: 16px;
+        }
+      }
+
+      .article {
+        .topicbox {
+          gap: 16px;
+
+          .card-img {
+            width: 320px;
+          }
+
+          img {
+            height: 220px;
+          }
+
+          .topic {
+            .context {
+              p {
+                padding-top: 8px;
+                font-size: 15px;
+              }
+
+              h2 {
+                font-size: 20px;
+              }
+            }
+
+            .time {
+              flex-direction: column;
+              gap: 8px;
+              padding-bottom: 0;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .subscription {
+    height: auto;
+    padding-top: 64px;
+    padding-bottom: 64px;
+    padding-left: 12px;
+    padding-right: 12px;
+
+    > img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+    }
+
+    .subscriptionbox {
+      position: relative;
+      height: auto;
+      padding-left: 0;
+      padding-right: 0;
+      flex-direction: column;
+      gap: 24px;
+
+      > div:first-child {
+        width: 100%;
+      }
+
+      .subscription-textbox {
+        width: 100%;
+        padding: 0;
+
+        h2 {
+          font-size: 48px;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .header {
+    .banner {
+      margin-bottom: 64px;
+
+      img {
+        height: 240px;
+      }
+
+      .banner-text {
+        width: 100%;
+        height: auto;
+
+        h2 {
+          font-size: 48px;
+        }
+
+        h3 {
+          font-size: 32px;
+        }
+      }
+
+      .background-text {
+        height: 100px;
+        top: 140px;
+        font-size: 110px;
+      }
+    }
+  }
+
+  .content {
+    .container {
+      width: 100%;
+      flex-direction: column;
+      gap: 32px;
+
+      .label {
+        width: calc(100% + 24px);
+        height: auto;
+        padding-right: 0;
+        margin-left: -12px;
+        margin-right: -12px;
+        position: static;
+        overflow-x: auto;
+        scrollbar-width: none;
+
+        &::-webkit-scrollbar {
+          display: none;
+        }
+
+        ul {
+          width: max-content;
+          display: flex;
+          flex-wrap: nowrap;
+          gap: 0;
+        }
+
+        li {
+          width: auto;
+          min-width: max-content;
+          line-height: 36px;
+        }
+
+        a {
+          display: block;
+          padding-left: 12px;
+          padding-right: 12px;
+        }
+      }
+
+      .article {
+        width: 100%;
+        gap: 48px;
+
+        .topicbox {
+          width: 100%;
+          flex-direction: column;
+          gap: 16px;
+
+          .card-img {
+            width: 100%;
+          }
+
+          img {
+            width: 100%;
+            height: auto;
+          }
+
+          .topic {
+            width: 100%;
+            height: auto;
+
+            .context {
+              p {
+                padding-top: 0;
+              }
+
+              h2 {
+                font-size: 24px;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .page {
+      margin-top: 64px;
+      margin-bottom: 64px;
+
+      .page-btn {
+        justify-content: center;
+
+        ul {
+          width: 100%;
+
+          a {
+            li {
+              width: 36px;
+              height: 36px;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .subscription {
+    padding-top: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    padding-right: 0;
+
+    .subscriptionbox {
+      gap: 0;
+
+      > div:first-child {
+        width: 100%;
+
+        img {
+          width: 100%;
+          height: auto;
+        }
+      }
+
+      .subscription-textbox {
+        padding-top: 64px;
+        padding-bottom: 64px;
+        padding-left: 20px;
+        padding-right: 20px;
+
+        h2 {
+          font-size: 36px;
+        }
+
+        .subscription-form {
+          height: 56px;
+          padding: 6px;
+
+          input {
+            padding-left: 16px;
+            padding-right: 8px;
+          }
+
+          button {
+            width: 72px;
+            height: 42px;
+          }
+        }
+      }
+    }
+  }
+}

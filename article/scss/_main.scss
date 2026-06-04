@@ -1,0 +1,261 @@
+.header{
+    width: 100%;
+    font-family: "Noto Sans", sans-serif;
+    display: flex;
+    justify-content: center;
+    background: #24140b;
+    ul{
+        max-width: 1296px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 0;
+    }
+    a{
+        text-decoration: none;
+        color: #fff;
+        font-size: 16px;
+    }
+    .material-symbols-outlined{
+        color: #fff;
+        font-size: 16px;
+    }
+}
+.content{
+    width: 100%;
+    font-family: "Noto Sans", sans-serif;
+    color: #404040;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin: 80px 0;
+    .content-header{
+        max-width: 1076px;
+        width: 100%;
+        p{
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.5;
+        }
+        h2{
+            font-size: 48px;
+            font-weight: 700;
+            line-height: 1.2;
+            padding-top: 16px;
+        }
+        h4{
+            font-size: 24px;
+            font-weight: 700;
+            line-height: 1.5;
+            padding: 16px 0;
+        }
+        .content-header-text{
+            display: flex;
+            justify-content: space-between;
+            gap:24px
+        }
+    }
+    .content-container{
+        max-width: 1076px;
+        width: 100%;
+        letter-spacing: 0.02em;
+        gap: 24px;
+        display: flex;
+        flex-direction: column;
+        p{
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.5;
+            padding-top: 16px;
+        }
+        h3{
+            font-size: 32px;
+            font-weight: 700;
+            line-height: 1.5;
+            padding-top: 16px;
+        }
+        h4{
+            font-size: 24px;
+            font-weight: 700;
+            line-height: 1.5;
+            
+        }
+        h5{
+            font-size: 20px;
+            font-weight: 700;
+            line-height: 1.5;
+        }
+        .think{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 100%;
+            background: #FDF7F1;
+            padding-top: 8px;
+            padding-left: 24px;
+            padding-right: 24px;
+            padding-bottom: 24px;
+        }
+        .tools{
+            width: 100%;
+            padding-top: 16px;
+        }
+        .tools-table{
+            max-width: 1076px;
+            width: 100%;
+            height: autopx;
+            font-family: sans-serif;
+            th, td {
+                border: 1px solid #737373;
+                padding: 12px 24px;
+                vertical-align: middle;
+                text-align: left;
+                font-size: 16px;
+                line-height: 1.5;
+                width: 25%;
+            }
+            thead{
+                tr{
+                background-color: #24140B;
+                }
+                th{
+                color: #ffffff;
+                font-weight: 700;
+                }
+            }
+            tbody{
+                tr{
+                  background-color: #FDF7F1;
+                }
+            }
+        }
+    }
+    .content-footer{
+        max-width: 1076px;
+        width: 100%;
+        letter-spacing: 0.02em;
+        border-top:1px solid #737373;
+        margin-top: 24px;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        padding-top: 16px;
+        gap: 24px;
+        p{
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.5;
+        }
+        .detail{
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            text-align: center;
+            align-items: center;
+            vertical-align: center;
+            .view{
+                display: flex;
+                padding: 12px 0;
+                gap: 12px;
+            }
+            .share{
+                display: flex;
+                gap: 16px;
+                align-items: center;
+                a{
+                    color: #404040;
+                    border: 1px solid #404040;
+                    border-radius: 50%;
+                    padding: 12px 12px;
+                    &:hover{
+                        background: #00000014;
+                    }
+                }
+            }
+        }
+    }
+}
+.related-blog{
+    width: 100%;
+    max-width: 1296px;
+    margin: 0 auto;
+    color: #404040;
+    font-family: "Noto Sans", sans-serif;
+    .blogs-container{
+        padding: 80px 0;
+        .blogs-title{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            user-select: none;
+            width: 100%;
+            p{
+                font-size: 16px;
+                line-height: 1.5;
+                font-weight: 700;
+            }
+            h2{
+                font-size: 96px;           
+                line-height: 1.2;
+                font-weight: 700;
+            }
+            button{
+                color: #404040;
+                background-color: #fff;
+                width: 113px;
+                height: 48px;
+                border-radius: 50px;
+                cursor: pointer;
+                 border: 1px solid #404040;
+            }
+        }
+        .blogs-card{
+            display: flex;
+            width: 100%;
+            justify-content: space-between;
+            a{
+                text-decoration: none;
+                color: #404040;
+            }
+            .blogs-cardbox{
+                width: 100%;
+                max-width: 416px;
+                height: auto;
+                p{
+                font-size: 16px;
+                    line-height: 1.5;
+                    font-weight: 500;
+                    padding-top: 12px;
+                }
+                h3{
+                    font-size: 24px;
+                    line-height: 1.5;
+                    font-weight: 700;
+                    padding-top: 12px;
+                }
+                .date{
+                    display: flex;
+                    font-size: 14px;
+                    line-height: 1.5;
+                    font-weight: 500;
+                    justify-content: space-between;
+                    .detail{
+                        display: flex;
+                        align-items: center;
+                        .icon {
+                            font-size: 18px;
+                            font-variation-settings:
+                            'FILL' 0,
+                            'wght' 200,
+                            'GRAD' 0,
+                            'opsz' 24;
+                            padding-right: 5px;
+                            padding-top: 12px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

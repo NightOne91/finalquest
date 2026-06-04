@@ -1,0 +1,397 @@
+.banner{
+    width: 100%;
+    display: flex;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    font-family: "Noto Sans", sans-serif;
+    font-weight: 700;
+    letter-spacing: .02em;
+    user-select: none;
+    text-align: center;
+    img {
+        width: 100%;
+        height: 380px;
+        object-fit: cover;
+    }
+    .banner-text{
+        max-width: 1296px;
+        width: 100%;
+        padding-left: 12px;
+        padding-right: 12px;
+        position: absolute;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: column;
+        gap: 8px;
+        top: 109px;
+        h2{
+            color: #fff;
+            font-size: 80px;
+            line-height: 1.2;
+        }
+        h3{
+            color: #fff;
+            font-size: 48px;
+            line-height: 1.2;
+        }
+        .banner-card{
+            width: 1076px;
+            height: 170px;
+            display: flex;
+            justify-content: space-between;
+            padding-top: 40px;
+            a{
+                text-decoration: none;
+                color:#404040;
+                display: block;
+                background-color:  #fff;
+                &:hover{
+                    color: #fff;
+                    background-color:  #24140b;
+                }
+            }
+            .banner-cardbox{
+                width: 251px;
+                height: 170px;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                padding: 32px 0;
+                line-height: 1.5;
+                p{
+                    font-size: 16px;
+                }
+                h4{
+                    font-size: 28px;
+                }
+            }
+        }
+    }
+}
+.label-list {
+  width: 100%;
+  .label-listbox {
+    max-width: 1296px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 40px 0;
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    .filter-btn {
+      width: 258px;
+      min-height: 51px;
+      border: 0;
+      background: transparent;
+      color: #404040;
+      font-size: 18px;
+      line-height: 1.5;
+      font-weight: 700;
+      cursor: pointer;
+      &:hover, &.active {
+        background: #24140b;
+        color: #fff;
+      }
+    }
+  }
+}
+.project-container{
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    font-family: "Noto Sans", sans-serif;
+    padding-bottom: 80px;
+    button{
+        color: #fff;
+        background: #404040;
+        width: 113px;
+        height: 48px;
+        border-radius: 999px;
+        cursor: pointer;
+    }
+    .project-card{
+        max-width: 1296px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        margin-bottom: 80px;
+        .project-cardbox{
+            &.is-hidden {
+                display: none;
+            }
+            .project-cardbackground{
+                width: 100%;
+                height: auto;
+                position: relative;
+                .project-cardboxtext{
+                    position: absolute;
+                    width: 386px;
+                    height: 341px;
+                    background: #FDF7F1;
+                    z-index: 1;
+                    top: 28px;
+                    left: 28px;
+                    text-align: center;
+                    color: #404040;
+                    padding: 40px 40px;
+                    line-height: 1.5;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: space-evenly;
+                    .date{
+                        font-size: 14px;
+                    }
+                    p{
+                        font-size: 16px;
+                        font-weight: 500;
+                    }
+                    h3{
+                        font-size: 24px;
+                        font-weight: 700;
+                    }
+                }
+            }   
+        }
+    } 
+}
+
+.card-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  padding: 50px;
+  overflow: hidden; // 防止卡片在畫面外時產生水平滾動條
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  
+  // 💡 設定平滑動畫過渡
+  transition: transform 0.8s ease-out, opacity 0.8s ease-out;
+}
+
+// ==============================
+// 1. 初始隱藏狀態 (尚未滾動到時)
+// ==============================
+.card-left {
+  opacity: 0;
+  transform: translateX(-150px); // 躲在左邊
+}
+
+.card-right {
+  opacity: 0;
+  transform: translateX(150px);  // 躲在右邊
+}
+
+// ==============================
+// 2. 觸發出現狀態 (當 JS 加上 .active 時)
+// ==============================
+.card.scroll-animate.active {
+  opacity: 1;
+  transform: translateX(0); // 回歸正常原位
+}
+
+
+
+
+/*給AI做彈窗，因為還沒學到怎麼用JS*/
+body.modal-open {
+  overflow: hidden;
+}
+
+.project-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  display: none;
+  font-family: "Noto Sans", sans-serif;
+
+  &.active {
+    display: block;
+  }
+}
+
+.project-modal-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.project-modal-dialog {
+  position: relative;
+  z-index: 1;
+  max-width: 1076px;
+  max-height: calc(100vh - 220px);
+  margin: 110px auto;
+  overflow-y: auto;
+  background: #fdf7f1;
+}
+
+.project-modal-bar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  height: 72px;
+  padding: 12px 24px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  background: #fff;
+}
+
+.project-modal-close {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 28px;
+    height: 1.5px;
+    background: #404040;
+  }
+
+  &::before {
+    transform: translate(-50%, -50%) rotate(45deg);
+  }
+
+  &::after {
+    transform: translate(-50%, -50%) rotate(-45deg);
+  }
+}
+
+.project-modal-hero {
+  width: 100%;
+  height: 294px;
+  display: block;
+  object-fit: cover;
+}
+
+.project-modal-summary {
+  padding: 40px;
+  background: #fff;
+  color: #404040;
+}
+
+.project-modal-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 24px;
+
+  p {
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    font-weight: 500;
+  }
+}
+
+.project-modal-title {
+  margin-bottom: 24px;
+
+  h2 {
+    margin-bottom: 12px;
+    font-size: 28px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    font-weight: 700;
+  }
+
+  p {
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    font-weight: 500;
+  }
+}
+
+.project-modal-description {
+  display: grid;
+  grid-template-columns: 1fr 310px;
+  gap: 24px;
+
+  > p,
+  .project-modal-spec p {
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    font-weight: 500;
+  }
+}
+
+.project-modal-spec {
+  padding-left: 24px;
+  border-left: 1px solid #737373;
+
+  p + p {
+    margin-top: 8px;
+  }
+}
+
+.project-modal-detail {
+  padding: 80px 40px;
+  background: #fdf7f1;
+
+  img {
+    width: 100%;
+    max-width: 836px;
+    display: block;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 767px) {
+  .project-modal-dialog {
+    width: 100%;
+  }
+
+  .project-modal-bar {
+    height: 64px;
+    padding: 8px 16px;
+  }
+
+  .project-modal-hero {
+    height: 220px;
+  }
+
+  .project-modal-summary {
+    padding: 24px;
+  }
+
+  .project-modal-meta {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .project-modal-title h2 {
+    font-size: 24px;
+  }
+
+  .project-modal-description {
+    grid-template-columns: 1fr;
+  }
+
+  .project-modal-spec {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .project-modal-detail {
+    padding: 40px 16px;
+  }
+}

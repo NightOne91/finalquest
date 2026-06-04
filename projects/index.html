@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>專案作品 | 六角任務</title>
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-25..0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!--給AI做JS相關，因為影片還沒看到那麼後面-->
+    <script src="js/all.js" defer></script>
+</head>
+<body>   
+    <div class="wrap">
+        <div class="layout">
+            <div class="layout-container">
+            <div class="l-title"><a href="../index/index.html" aria-label="Nelson">
+            <img src="https://raw.githubusercontent.com/hexschool/2022-web-layout-training/main/2026-web-camp/device-pc.svg" alt="Nelson">
+          </a></div>
+          <!--漢堡-->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <div class="l-list">
+                <ul>
+                    <li><a href="../service/index.html">服務項目</a></li>
+                    <li><a href="../projects/index.html">專案作品</a></li>
+                    <li><a href="../blog/index.html">部落格</a></li>
+                    <li><a href="#contact-section">與我聯絡</a></li>
+                </ul>
+            </div>
+            </div>
+        </div>
+        <div class="banner">
+            <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/project_banner.png?raw=true" alt="專案圖">
+            <div class="banner-background"></div>
+            <div class="banner-text">
+                <div class="banner-textbox1"><h2>PROJECTS</h2></div>
+                <div class="banner-textbox2"><h3>專案作品</h3></div>
+            </div>
+        </div>
+        <div class="label-list">
+            <ul class="label-listbox">
+                <li><button type="button" class="filter-btn active" data-filter="all">全部</button></li>
+                <li><button type="button" class="filter-btn" data-filter="graphic">平面設計</button></li>
+                <li><button type="button" class="filter-btn" data-filter="web">網頁設計</button></li>
+                <li><button type="button" class="filter-btn" data-filter="frontend">前端切版</button></li>
+                <li><button type="button" class="filter-btn" data-filter="backend">後端開發</button></li>
+            </ul>
+        </div>
+        <div class="project-container">
+            <div class="project-card card-container">
+                <div class="project-cardbox card scroll-animate card-right" data-category="graphic web">
+                    <div class="project-cardbackground"><img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/project_1.png?raw=true" alt="">
+                        <div class="project-cardboxtext">
+                            <p class="date">Oct 16, 2025</p>
+                            <p>平面設計 · 網頁設計</p>
+                            <h3>品牌視覺與電商整合，多肉植物品牌電商建置</h3>
+                            <p>從品牌識別設計到 RWD 網站開發，打造療癒系植栽購物體驗</p>
+                            <div><button type="button" class="project-modal-open" data-modal="project-1">前往專案</button></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-cardbox card scroll-animate card-left" data-category="graphic web frontend">
+                    <div class="project-cardbackground"><img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/project_2.png?raw=true" alt="">
+                        <div class="project-cardboxtext">
+                            <p class="date">Oct 16, 2025</p>
+                            <p>平面設計 · 網頁設計 · 前端切版</p>
+                            <h3>數位產品 UI/UX 設計，個人化財務視覺化軟體</h3>
+                            <p>運用數據視覺化邏輯，將複雜的財務數據轉化為直覺的操作介面</p>
+                            <div><button type="button" class="project-modal-open" data-modal="project-2">前往專案</button></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-cardbox card scroll-animate card-right" data-category="frontend backend">
+                    <div class="project-cardbackground"><img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/project_3.png?raw=true" alt="">
+                        <div class="project-cardboxtext">
+                            <p class="date">Oct 16, 2025</p>
+                            <p>前端切版 · 後端開發</p>
+                            <h3>品牌識別與包裝設計，法式甜點品牌視覺重塑</h3>
+                            <p>以溫暖、輕盈的視覺語言，精準定位高質感甜點市場的品牌形象</p>
+                            <div><button type="button" class="project-modal-open" data-modal="project-3">前往專案</button></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-cardbox card scroll-animate card-left" data-category="web frontend backend">
+                    <div class="project-cardbackground"><img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/project_4.png?raw=true" alt="">
+                        <div class="project-cardboxtext">
+                            <p class="date">Oct 16, 2025</p>
+                            <p>網頁設計 · 前端切板 · 後端開發</p>
+                            <h3>金融科技系統設計，Open Bank API 數據整合平台</h3>
+                            <p>串接第三方 API 並規劃穩定的後端架構，建構安全的資產管理後台。</p>
+                            <div><button type="button" class="project-modal-open" data-modal="project-4">前往專案</button></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#"><button>探索更多</button></a>
+        </div>
+        <div class="footer" id="contact-section">
+            <div class="footerbox">
+                <div class="footerboxL">
+                    <div class="footerboxL1">
+                        <h3>與我聯絡</h3>
+                        <h2>CONTACT</h2>
+                    </div>
+                    <div class="footerboxL2">
+                        <p>若有數位產品設計和開發相關問題</p>
+                        <p>歡迎填寫表單 或 直接與我聯絡！</p>
+                    </div>
+                    <div class="footerboxL3">
+                        <div class="footerboxL3-1" >
+                            <a href="#" class="btn"><i class="bi bi-instagram"></i></a>
+                            <a href="#" class="btn"><i class="bi bi-line"></i></a>
+                            <a href="#" class="btn"><i class="bi bi-linkedin"></i></a>
+                        </div>
+                        <div class="footerboxL3-2">
+                            <a href="#"><i class="bi bi-envelope-open"></i>    service@hexschool.com</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footerboxR">
+                    <form class="contact-form">
+                        <div class="form-row-group">
+                            <div class="form-control-wrap"><input type="text" placeholder="姓名" class="form-input"></div>
+                            <div class="form-control-wrap"><input type="tel" placeholder="手機號碼" class="form-input"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="電子信箱" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="備註" rows="5" class="form-textarea"></textarea>
+                        </div>
+                        <button type="submit" class="form-submit-btn">送出</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--給AI做彈窗，因為還沒學到怎麼用JS-->
+    <div class="project-modal" id="project-1" aria-hidden="true">
+        <div class="project-modal-overlay" data-modal-close></div>
+        <div class="project-modal-dialog">
+            <div class="project-modal-bar">
+                <button type="button" class="project-modal-close" data-modal-close aria-label="關閉"></button>
+            </div>
+            <img class="project-modal-hero" src="https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/project_1.png?raw=true" alt="多肉植物品牌電商建置">
+            <div class="project-modal-summary">
+                <div class="project-modal-meta">
+                    <p>平面設計 ・ 網頁設計</p>
+                    <p>Oct 16, 2022</p>
+                </div>
+                <div class="project-modal-title">
+                    <h2>品牌視覺與電商整合，多肉植物品牌電商建置</h2>
+                    <p>從品牌識別設計到 RWD 網站開發，打造療癒系植栽購物體驗</p>
+                </div>
+                <div class="project-modal-description">
+                    <p>
+                        我們將大自然的平靜感轉化為數位語彙，透過揉合大地色系與極簡排版，
+                        為「PLANTIQUE LIFE」建構出專屬的視覺靈魂。在開發過程中，
+                        我們秉持對細節的極致追求，確保從品牌 Logo 到每一個組件的轉場，
+                        皆展現像素級的精準。
+                    </p>
+                    <div class="project-modal-spec">
+                        <p>設計原則：植栽藝術、日系風格、暖陽視覺</p>
+                        <p>開發方式：Bootstrap、Javascript</p>
+                    </div>
+                </div>
+            </div>
+            <div class="project-modal-detail">
+                <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/project_modal_pic.png?raw=true" alt="專案詳細畫面">
+            </div>
+        </div>
+    </div>
+    <div class="project-modal" id="project-2" aria-hidden="true">
+        <div class="project-modal-overlay" data-modal-close></div>
+        <div class="project-modal-dialog">
+            <div class="project-modal-bar">
+                <button type="button" class="project-modal-close" data-modal-close aria-label="關閉"></button>
+            </div>
+            <img class="project-modal-hero" src="https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/project_2.png?raw=true" alt="">
+            <div class="project-modal-summary">
+                <div class="project-modal-meta">
+                    <p>平面設計 ・ 網頁設計</p>
+                    <p>Oct 16, 2022</p>
+                </div>
+                <div class="project-modal-title">
+                    <h2>品牌視覺與電商整合，多肉植物品牌電商建置</h2>
+                    <p>從品牌識別設計到 RWD 網站開發，打造療癒系植栽購物體驗</p>
+                </div>
+                <div class="project-modal-description">
+                    <p>
+                        我們將大自然的平靜感轉化為數位語彙，透過揉合大地色系與極簡排版，
+                        為「PLANTIQUE LIFE」建構出專屬的視覺靈魂。在開發過程中，
+                        我們秉持對細節的極致追求，確保從品牌 Logo 到每一個組件的轉場，
+                        皆展現像素級的精準。
+                    </p>
+                    <div class="project-modal-spec">
+                        <p>設計原則：植栽藝術、日系風格、暖陽視覺</p>
+                        <p>開發方式：Bootstrap、Javascript</p>
+                    </div>
+                </div>
+            </div>
+            <div class="project-modal-detail">
+                <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/project_modal_pic.png?raw=true" alt="專案詳細畫面">
+            </div>
+        </div>
+    </div>
+    <div class="project-modal" id="project-3" aria-hidden="true">
+        <div class="project-modal-overlay" data-modal-close></div>
+        <div class="project-modal-dialog">
+            <div class="project-modal-bar">
+                <button type="button" class="project-modal-close" data-modal-close aria-label="關閉"></button>
+            </div>
+            <img class="project-modal-hero" src="https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/project_3.png?raw=true" alt="">
+            <div class="project-modal-summary">
+                <div class="project-modal-meta">
+                    <p>平面設計 ・ 網頁設計</p>
+                    <p>Oct 16, 2022</p>
+                </div>
+                <div class="project-modal-title">
+                    <h2>品牌視覺與電商整合，多肉植物品牌電商建置</h2>
+                    <p>從品牌識別設計到 RWD 網站開發，打造療癒系植栽購物體驗</p>
+                </div>
+                <div class="project-modal-description">
+                    <p>
+                        我們將大自然的平靜感轉化為數位語彙，透過揉合大地色系與極簡排版，
+                        為「PLANTIQUE LIFE」建構出專屬的視覺靈魂。在開發過程中，
+                        我們秉持對細節的極致追求，確保從品牌 Logo 到每一個組件的轉場，
+                        皆展現像素級的精準。
+                    </p>
+                    <div class="project-modal-spec">
+                        <p>設計原則：植栽藝術、日系風格、暖陽視覺</p>
+                        <p>開發方式：Bootstrap、Javascript</p>
+                    </div>
+                </div>
+            </div>
+            <div class="project-modal-detail">
+                <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/project_modal_pic.png?raw=true" alt="專案詳細畫面">
+            </div>
+        </div>
+    </div>
+    <div class="project-modal" id="project-4" aria-hidden="true">
+        <div class="project-modal-overlay" data-modal-close></div>
+        <div class="project-modal-dialog">
+            <div class="project-modal-bar">
+                <button type="button" class="project-modal-close" data-modal-close aria-label="關閉"></button>
+            </div>
+            <img class="project-modal-hero" src="https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/project_4.png?raw=true" alt="">
+            <div class="project-modal-summary">
+                <div class="project-modal-meta">
+                    <p>平面設計 ・ 網頁設計</p>
+                    <p>Oct 16, 2022</p>
+                </div>
+                <div class="project-modal-title">
+                    <h2>品牌視覺與電商整合，多肉植物品牌電商建置</h2>
+                    <p>從品牌識別設計到 RWD 網站開發，打造療癒系植栽購物體驗</p>
+                </div>
+                <div class="project-modal-description">
+                    <p>
+                        我們將大自然的平靜感轉化為數位語彙，透過揉合大地色系與極簡排版，
+                        為「PLANTIQUE LIFE」建構出專屬的視覺靈魂。在開發過程中，
+                        我們秉持對細節的極致追求，確保從品牌 Logo 到每一個組件的轉場，
+                        皆展現像素級的精準。
+                    </p>
+                    <div class="project-modal-spec">
+                        <p>設計原則：植栽藝術、日系風格、暖陽視覺</p>
+                        <p>開發方式：Bootstrap、Javascript</p>
+                    </div>
+                </div>
+            </div>
+            <div class="project-modal-detail">
+                <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/project_modal_pic.png?raw=true" alt="專案詳細畫面">
+            </div>
+        </div>
+    </div>
+  <script src="../js/site.js"></script>
+</body>
+</html>
